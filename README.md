@@ -17,7 +17,7 @@ Goodburger was developed to simplify the food ordering process for both customer
   * Github
   * Scene Builder
 ## Project Architecture
-![GoodBurger UML class diagram](docs/Goodburger_FinalUML.png)
+[View the UML diagram](docs/Goodburger_FinalUML.png)
 
 GoodBurger is a ordering app for a burger restaurant. Customers can sign in, register, or continue as a guest, then browse the menu by category, customize items with add-ons, and manage their orders. At checkout they can choose when they will pick it up and edit their order. It has a rewards system that tracks points that can be redeemed for free items such as soda, fries, or salad. the app has a poker minigame that lets the users play with their points to earn more or pssible loose them all. 
 ## Running the Application
