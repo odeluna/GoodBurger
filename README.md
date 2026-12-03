@@ -22,6 +22,11 @@ GoodBurger was developed to streamline the food ordering process for both custom
   * Github
   * Scene Builder
   * Maven
+## Contributers
+ * Anthony Lassiter
+ * Fabricio Ocampo
+ * Kristian Vega
+ * Olivia de Luna
 ## Project Architecture
 [View the UML diagram](docs/Goodburger_FinalUML.png)
 
@@ -83,6 +88,8 @@ GoodBurger/
 * resources/ - Application assets such as images, stylesheets, and configuration files.
 * docs/ - UML diagrams and project documentation.
 * previews/ - Screenshots and visual assets used in documentation.
+## Known Issues
+ * Payment processing is not currently implemented.
 ## Future Improvements
   * Payment gateway integration
   * Recommendation engine
