@@ -21,6 +21,9 @@ Goodburger was developed to simplify the food ordering process for both customer
 
 GoodBurger is a ordering app for a burger restaurant. Customers can sign in, register, or continue as a guest, then browse the menu by category, customize items with add-ons, and manage their orders. At checkout they can choose when they will pick it up and edit their order. It has a rewards system that tracks points that can be redeemed for free items such as soda, fries, or salad. the app has a poker minigame that lets the users play with their points to earn more or pssible loose them all. 
 ## Running the Application
+On Windows: double-click `run-windows.bat` (requires Java 21; the app jar and JavaFX libraries are bundled in `windows-runtime/`).
+On Linux: run `./run-linux.sh` (requires Java 21 and Maven; it builds the app automatically if the jar is missing).
+
 You can test this application by creating your own user account or by using the following credentials:
   User: test.test@gmail.com
   Password: test1
